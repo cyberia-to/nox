@@ -184,6 +184,9 @@ impl<const N: usize> Reduction<N> {
         }
     }
 
+    /// the nodes `hash_data` allocates: four atoms and three pairs
+    pub const HASH_DATA_NODES: u32 = 7;
+
     /// build hash data: pair(pair(h0, h1), pair(h2, h3))
     pub fn hash_data(&mut self, digest: &Digest) -> Option<Order> {
         let h0 = self.atom(digest[0])?;

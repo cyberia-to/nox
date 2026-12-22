@@ -57,7 +57,7 @@ pub(super) fn allocation_headroom<const N: usize>(
                 .and_then(|r| ar.atom_value(r))
                 .is_some_and(|v| v.as_u64() == 0)
         {
-            7
+            Reduction::<N>::HASH_DATA_NODES
         } else {
             0
         };
@@ -74,7 +74,7 @@ pub(super) fn allocation_headroom<const N: usize>(
     };
     match frame.phase {
         Phase::Unary(_) => match frame.row.r[0] {
-            15 => 7,
+            15 => Reduction::<N>::HASH_DATA_NODES,
             8 | 13 => 1,
             _ => 0,
         },

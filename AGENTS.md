@@ -567,6 +567,7 @@ Layer 2: 36 genesis jets (hash, poly_eval, merkle_verify, fri_fold, ntt families
 | bbg | `~/git/bbg/` | authenticated state (Big Badass Graph) |
 | trident | `~/git/trident/` | high-level language, compiles to nox |
 | cyber | `~/git/cyber/` | knowledge graph (parent subgraph) |
+| honeycrisp | `~/git/honeycrisp/` | Apple Silicon kernels; `acpu` is a path dependency (`../../honeycrisp/acpu`) for the macOS aarch64 build |
 
 ## do not touch zones
 
