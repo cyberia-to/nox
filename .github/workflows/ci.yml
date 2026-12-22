@@ -25,10 +25,10 @@ env:
   CARGO_TERM_COLOR: always
   # empty = strata's default branch
   STRATA_REF: ""
-  # hemera's 0.4 line; set to main once hemera#25 (release/0.4 -> main) lands
-  HEMERA_REF: release/0.4
-  # lens's 0.2 line; set to master once lens#36 lands
-  LENS_REF: release/0.2
+  # hemera and lens: empty = the default branch, which carries hemera 0.4 and
+  # lens 0.2 once the set this landed with (hemera#28, lens#43) is merged
+  HEMERA_REF: ""
+  LENS_REF: ""
   # empty = honeycrisp's default branch
   HONEYCRISP_REF: ""
 
